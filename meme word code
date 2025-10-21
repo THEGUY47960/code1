@@ -1,0 +1,9 @@
+meme_dict = {
+    "aura": "aura refers to a person's distinctive, often effortless, vibe, or "coolness factor""
+    "sigma": "sigma" typically refers to an independent, self-assured man
+}
+word = imput("write a word you don't understand")
+if word in meme_dict.keys():
+    print(meme_dict.keys[word])
+else:
+    print("word not found")
